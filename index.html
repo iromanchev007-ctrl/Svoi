@@ -72,7 +72,10 @@
   <header class="header" id="header">
     <div class="container header__inner">
       <a class="brand" href="#hero" aria-label="Автосервис Свой — на главную">
-        <span class="brand__mark" aria-hidden="true">С</span>
+        <span class="brand__mark">
+          <img class="js-img brand__logo" src="assets/logo.jpg" alt="Логотип Автосервис Свой" width="44" height="44" />
+          <span class="brand__fallback" aria-hidden="true">С</span>
+        </span>
         <span class="brand__text">
           <span class="brand__name">Свой</span>
           <span class="brand__sub">Автосервис</span>
@@ -98,15 +101,18 @@
 
     <!-- ====================== HERO ====================== -->
     <section class="hero" id="hero">
-      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__bg" aria-hidden="true">
+        <img class="js-img hero__photo" src="assets/hero-bg.jpg" alt="" />
+      </div>
       <div class="container hero__inner">
         <div class="hero__content reveal">
-          <div class="emblem" aria-hidden="true">
-            <div class="emblem__ring">
+          <div class="emblem">
+            <div class="emblem__ring" aria-hidden="true">
               <span class="emblem__top">Опытные мастера</span>
               <span class="emblem__brand">Свой</span>
               <span class="emblem__bottom">Оплата по факту работ</span>
             </div>
+            <img class="js-img emblem__img" src="assets/logo.png" alt="Эмблема автосервиса «Свой»" width="150" height="150" />
           </div>
 
           <p class="hero__eyebrow">Автосервис в Москве · стаж более 20 лет</p>
@@ -207,59 +213,51 @@
 
         <div class="services">
           <article class="service reveal">
-            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V6a3 3 0 0 1 6 0v5"/><rect x="7" y="11" width="10" height="10" rx="2"/><path d="M12 15v2"/></svg></div>
-            <h3 class="service__title">Покраска авто</h3>
-            <p class="service__text">Покраска элемента и всех видов кузовных деталей с подбором цвета.</p>
-            <p class="service__price">от <strong>1 500 ₽</strong></p>
+            <div class="service__media">
+              <span class="service__ph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V6a3 3 0 0 1 6 0v5"/><rect x="7" y="11" width="10" height="10" rx="2"/><path d="M12 15v2"/></svg></span>
+              <img class="js-img service__img" src="assets/services/kuzovnoy-remont.jpg" alt="Кузовной ремонт и покраска — результат до и после" loading="lazy" width="800" height="500" />
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Кузовной ремонт и покраска</h3>
+              <p class="service__text">Восстановление геометрии кузова и покраска с точным подбором цвета.</p>
+              <p class="service__price">от <strong>1 500 ₽</strong></p>
+            </div>
           </article>
 
           <article class="service reveal">
-            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg></div>
-            <h3 class="service__title">Малярный ремонт и покраска</h3>
-            <p class="service__text">Подготовка, шпатлёвка, грунт и финишная покраска с гарантией качества.</p>
-            <p class="service__price">от <strong>4 000 ₽</strong></p>
+            <div class="service__media">
+              <span class="service__ph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.5 8.5a2.12 2.12 0 0 1-3-3L12 9"/><path d="M17.6 6.4 14 10l-2-2 3.6-3.6a2.83 2.83 0 0 1 4 4z"/></svg></span>
+              <img class="js-img service__img" src="assets/services/zhestyano-malyarnye.jpg" alt="Жестяно-малярные работы — удаление вмятин" loading="lazy" width="800" height="500" />
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Жестяно-малярные работы</h3>
+              <p class="service__text">Рихтовка, устранение вмятин и сколов, ремонт повреждённых элементов кузова.</p>
+              <p class="service__price">от <strong>1 750 ₽</strong></p>
+            </div>
           </article>
 
           <article class="service reveal">
-            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m14.7 6.3 3-3 3 3-3 3"/><path d="M14.7 6.3 3 18v3h3L17.7 9.3"/><path d="m9 12 3 3"/></svg></div>
-            <h3 class="service__title">Покраска + малярный ремонт</h3>
-            <p class="service__text">Комплексное восстановление лакокрасочного покрытия кузова.</p>
-            <p class="service__price">от <strong>9 000 ₽</strong></p>
+            <div class="service__media">
+              <span class="service__ph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m14.7 6.3 3-3 3 3-3 3"/><path d="M14.7 6.3 3 18v3h3L17.7 9.3"/><path d="m9 12 3 3"/></svg></span>
+              <img class="js-img service__img" src="assets/services/malyarnye-raboty.jpg" alt="Малярные работы и покраска элемента" loading="lazy" width="800" height="500" />
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Малярные работы и покраска</h3>
+              <p class="service__text">Подготовка и покраска элемента или всего авто в камере — ровный, стойкий результат.</p>
+              <p class="service__price">от <strong>4 000 ₽</strong></p>
+            </div>
           </article>
 
           <article class="service reveal">
-            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.5 8.5a2.12 2.12 0 0 1-3-3L12 9"/><path d="M17.6 6.4 14 10l-2-2 3.6-3.6a2.83 2.83 0 0 1 4 4z"/></svg></div>
-            <h3 class="service__title">Жестяно-малярные работы</h3>
-            <p class="service__text">Рихтовка, восстановление геометрии и устранение вмятин.</p>
-            <p class="service__price">от <strong>1 750 ₽</strong></p>
-          </article>
-
-          <article class="service reveal">
-            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2 21 8.5 8.5 21H2v-6.5L14.5 2z"/><path d="m11 5 8 8"/></svg></div>
-            <h3 class="service__title">Малярные и кузовные работы</h3>
-            <p class="service__text">Полный цикл кузовного ремонта: от вмятины до полной реставрации.</p>
-            <p class="service__price">от <strong>1 500 ₽</strong></p>
-          </article>
-
-          <article class="service reveal">
-            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M6 12V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/><path d="M5 16h14"/><circle cx="7" cy="18" r="1.5"/><circle cx="17" cy="18" r="1.5"/></svg></div>
-            <h3 class="service__title">Покраска + жестяные работы</h3>
-            <p class="service__text">Комплексный кузовной ремонт с покраской после механических повреждений.</p>
-            <p class="service__price">от <strong>6 000 ₽</strong></p>
-          </article>
-
-          <article class="service reveal">
-            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="m4.9 4.9 2.8 2.8"/><path d="M2 12h4"/><path d="M12 12 22 7"/><circle cx="12" cy="12" r="3"/></svg></div>
-            <h3 class="service__title">Покраска заводского качества</h3>
-            <p class="service__text">Заводская технология окраски с точным компьютерным подбором цвета.</p>
-            <p class="service__price">от <strong>3 590 ₽</strong></p>
-          </article>
-
-          <article class="service reveal">
-            <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5L12 3z"/></svg></div>
-            <h3 class="service__title">Качественная покраска авто</h3>
-            <p class="service__text">Покраска под ключ с полировкой и контролем качества покрытия.</p>
-            <p class="service__price">от <strong>4 500 ₽</strong></p>
+            <div class="service__media">
+              <span class="service__ph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <img class="js-img service__img" src="assets/services/posle-dtp.jpg" alt="Восстановление автомобиля после ДТП" loading="lazy" width="800" height="500" />
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Восстановление после ДТП</h3>
+              <p class="service__text">Сложный кузовной ремонт после аварии: стапельные и сварочные работы под ключ.</p>
+              <p class="service__price">от <strong>6 000 ₽</strong></p>
+            </div>
           </article>
         </div>
 
@@ -441,7 +439,10 @@
     <div class="container footer__inner">
       <div class="footer__col">
         <a class="brand brand--footer" href="#hero">
-          <span class="brand__mark" aria-hidden="true">С</span>
+          <span class="brand__mark">
+            <img class="js-img brand__logo" src="assets/logo.png" alt="Логотип Автосервис Свой" width="44" height="44" />
+            <span class="brand__fallback" aria-hidden="true">С</span>
+          </span>
           <span class="brand__text">
             <span class="brand__name">Свой</span>
             <span class="brand__sub">Автосервис</span>
