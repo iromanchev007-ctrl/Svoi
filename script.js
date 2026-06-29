@@ -19,7 +19,14 @@
      fallback stays visible (no broken-image icon). */
   $$(".js-img").forEach((img) => {
     const reveal = () => img.classList.add("is-loaded");
-    const fail = () => { img.classList.remove("is-loaded"); img.style.display = "none"; };
+    const fail = () => {
+      img.classList.remove("is-loaded");
+      img.style.display = "none";
+      // collapse the wrapper (e.g. hero emblem) so no empty gap is left
+      if (img.hasAttribute("data-collapse-on-error") && img.parentElement) {
+        img.parentElement.style.display = "none";
+      }
+    };
     if (img.complete) {
       img.naturalWidth > 0 ? reveal() : fail();
     }
