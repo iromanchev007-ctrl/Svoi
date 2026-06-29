@@ -13,6 +13,20 @@
   const yearEl = $("#year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  /* ---------- Images: fade in real photo, fall back to placeholder ----------
+     Each <img class="js-img"> sits over a CSS fallback (icon / emblem / letter).
+     On success the photo fades in; on error the photo is hidden so the
+     fallback stays visible (no broken-image icon). */
+  $$(".js-img").forEach((img) => {
+    const reveal = () => img.classList.add("is-loaded");
+    const fail = () => { img.classList.remove("is-loaded"); img.style.display = "none"; };
+    if (img.complete) {
+      img.naturalWidth > 0 ? reveal() : fail();
+    }
+    img.addEventListener("load", reveal);
+    img.addEventListener("error", fail);
+  });
+
   /* ---------- Header: shrink/darken on scroll ---------- */
   const header = $("#header");
   const onScroll = () => {
